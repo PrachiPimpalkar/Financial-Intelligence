@@ -29,6 +29,14 @@ The workflow covers data preparation, validation, reconciliation, database integ
 | Power BI | Interactive dashboard development |
 | DAX | KPI calculations and financial measures |
 
+
+## Dashboard Preview
+
+The following dashboard presents financial performance, expense composition and key financial indicators across FY2025 and FY2026.
+
+![Financial Intelligence Dashboard](financial_dashboard.png)
+
+
 ## Project Workflow
 
 ### 1. Data Preparation & Validation – Excel
